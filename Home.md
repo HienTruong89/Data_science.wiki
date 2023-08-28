@@ -1,6 +1,7 @@
 # Welcome to the Data_science wiki!
 
-In this home GitHub, we try to explain the fundamentals of data science and relevant modules which data scientists are often working with.
+In this home GitHub, the fundamentals of data science are simply explained. 
+Four relevant modules that data scientists often work with are studied using Python language
 
 # What is Data Science? 
 
