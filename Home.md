@@ -23,3 +23,7 @@ This GitHub home aims to work on four popular data science modules:
 - Then the models help us predict the future trends based on the current dataset. 
 - Business men and researchers used the findings to drive their decisions on business actions or research orientation. 
 
+# Reference 
+1. Amazon, 2023. What is Data Science? https://aws.amazon.com/what-is/data-science/
+2. 
+
