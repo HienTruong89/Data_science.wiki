@@ -16,7 +16,7 @@ This GitHub home aims to work on four popular data science modules:
 - Natural language processing 
 - Imaging processing   
 
-# 3. How does data science benefit business and scientific research?
+# How does data science benefit business and scientific research?
 
 - To answer this question, we just need to work with data, such as through exploratory data analysis and building predictive models using machine learning. 
 - From the meaningful insights, we can see trends and correlations between variables in the data. 
