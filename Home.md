@@ -8,3 +8,18 @@ In this home GitHub, we try to explain the fundamentals of data science and rele
 Data science is a combination of multidisciplinary fields of mathematics, statistics, artificial intelligence, and computer science that aims to extract meaningful insights from big data. 
 
 ![image](https://github.com/HienTruong89/Data_science/assets/57845157/6de11751-1dbb-4c99-ae45-770aa4df76d4)
+
+# 2. Data science modules
+This GitHub home aims to work on four popular data science modules: 
+- Machine learning 
+- Deep learning 
+- Natural language processing 
+- Imaging processing   
+
+# 3. How does data science benefit business and scientific research?
+
+- To answer this question, we just need to work with data, such as through exploratory data analysis and building predictive models using machine learning. 
+- From the meaningful insights, we can see trends and correlations between variables in the data. 
+- Then the models help us predict the future trends based on the current dataset. 
+- Business men and researchers used the findings to drive their decisions on business actions or research orientation. 
+
