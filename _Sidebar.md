@@ -1,4 +1,4 @@
 * [Home page](Home)
 * Quick start
-   * [Case studies](Case studies_)
+   * [Case studies_](Case studies)
    * [Python codes](Python with case studies)
