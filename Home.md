@@ -1,9 +1,9 @@
-# Welcome to the Data_science wiki!
+Welcome to the data science wiki!
 
-In this home GitHub, the fundamentals of data science are simply explained. 
-Four relevant modules that data scientists often work with are studied using Python language
+On GitHub, the fundamentals of data science are simply explained.
+Four relevant modules that data scientists often work with are studied using the Python language
 
-# What is Data Science? 
+What is data science?
 
 # 1. Definition
 Data science is a combination of multidisciplinary fields of mathematics, statistics, artificial intelligence, and computer science that aims to extract meaningful insights from big data. 
@@ -17,12 +17,12 @@ This GitHub home aims to work on four popular data science modules:
 - Natural language processing 
 - Imaging processing   
 
-# How does data science benefit business and scientific research?
+How does data science benefit business and scientific research?
 
 - To answer this question, we just need to work with data, such as through exploratory data analysis and building predictive models using machine learning. 
 - From the meaningful insights, we can see trends and correlations between variables in the data. 
-- Then the models help us predict the future trends based on the current dataset. 
-- Business men and researchers used the findings to drive their decisions on business actions or research orientation. 
+- Then the models help us predict future trends based on the current dataset. 
+- Businessmen and researchers used the findings to drive their decisions on business actions or research orientation. 
 
 # Reference 
 1. Amazon, 2023. What is Data Science? https://aws.amazon.com/what-is/data-science/
